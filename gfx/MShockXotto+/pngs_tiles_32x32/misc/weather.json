@@ -1,7 +1,7 @@
 [
   {
     "id": "weather_snowflake",
-    "fg": [ "984_weather_snowflake_0" ],
+    "fg": [ "984_weather_snowflake" ],
     "rotates": false,
     "bg": [  ]
   },

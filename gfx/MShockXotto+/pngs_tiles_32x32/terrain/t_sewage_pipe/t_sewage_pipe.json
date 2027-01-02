@@ -1,7 +1,7 @@
 [
   {
     "id": "t_sewage_pipe",
-    "fg": [ "t_sewage_pipe_0" ],
+    "fg": [ "t_sewage_pipe" ],
     "bg": [ "993_t_missile_exploded_3" ],
     "rotates": false,
     "multitile": true,
@@ -11,7 +11,7 @@
       { "id": "edge", "fg": [ "t_sewage_pipe_3" ], "bg": [ "993_t_missile_exploded_3" ] },
       { "id": "t_connection", "fg": [ "t_sewage_pipe_4" ], "bg": [ "993_t_missile_exploded_3" ] },
       { "id": "end_piece", "fg": [ "t_sewage_pipe_5" ], "bg": [ "993_t_missile_exploded_3" ] },
-      { "id": "unconnected", "fg": [ "t_sewage_pipe_0" ], "bg": [ "993_t_missile_exploded_3" ] }
+      { "id": "unconnected", "fg": [ "t_sewage_pipe" ], "bg": [ "993_t_missile_exploded_3" ] }
     ]
   }
 ]

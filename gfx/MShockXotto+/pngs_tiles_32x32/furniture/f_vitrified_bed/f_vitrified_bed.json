@@ -1,12 +1,12 @@
 {
   "id": "f_vitrified_bed",
   "fg": [
-    "f_vitrified_bed_0"
+    "f_vitrified_bed"
   ],
   "rotates": false,
   "multitile": true,
   "additional_tiles": [
-    { "id": "center", "fg": [ "f_vitrified_bed_0" ], "bg": [  ] },
+    { "id": "center", "fg": [ "f_vitrified_bed" ], "bg": [  ] },
     { "id": "corner", "fg": [ "f_vitrified_bed_1" ], "bg": [  ] },
     { "id": "edge", "fg": [ "f_vitrified_bed_2" ], "bg": [  ] },
     { "id": "end_piece", "fg": [ "f_vitrified_bed_3" ], "bg": [  ] },
