@@ -1,11 +1,11 @@
 [
   {
     "id": "f_vitrified_bathtub",
-    "fg": [ "f_vitrified_bathtub_0" ],
+    "fg": [ "f_vitrified_bathtub" ],
     "rotates": true,
     "multitile": true,
     "additional_tiles": [
-      { "id": "unconnected", "fg": [ "f_vitrified_bathtub_0" ], "bg": [  ] },
+      { "id": "unconnected", "fg": [ "f_vitrified_bathtub" ], "bg": [  ] },
       { "id": "corner", "fg": [ "f_vitrified_bathtub_1" ], "bg": [  ] },
       { "id": "edge", "fg": [ "f_vitrified_bathtub_2" ], "bg": [  ] },
       { "id": "end_piece", "fg": [ "f_vitrified_bathtub_3" ], "bg": [  ] },

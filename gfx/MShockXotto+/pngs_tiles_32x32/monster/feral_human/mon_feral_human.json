@@ -2,7 +2,7 @@
   {
     "id": "mon_feral_human_crowbar",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_crowbar_0" },
+      { "weight": 1, "sprite": "mon_feral_human_crowbar" },
       { "weight": 1, "sprite": "mon_feral_human_crowbar_1" },
       { "weight": 1, "sprite": "mon_feral_human_crowbar_2" },
       { "weight": 1, "sprite": "mon_feral_human_crowbar_3" },
@@ -16,7 +16,7 @@
   {
     "id": "mon_feral_human_pipe",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_pipe_0" },
+      { "weight": 1, "sprite": "mon_feral_human_pipe" },
       { "weight": 1, "sprite": "mon_feral_human_pipe_1" },
       { "weight": 1, "sprite": "mon_feral_human_pipe_2" },
       { "weight": 1, "sprite": "mon_feral_human_pipe_3" },
@@ -30,7 +30,7 @@
   {
     "id": "mon_feral_human_axe",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_axe_0" },
+      { "weight": 1, "sprite": "mon_feral_human_axe" },
       { "weight": 1, "sprite": "mon_feral_human_axe_1" },
       { "weight": 1, "sprite": "mon_feral_human_axe_2" },
       { "weight": 1, "sprite": "mon_feral_human_axe_3" },
@@ -80,7 +80,7 @@
   {
     "id": "mon_feral_human_pipe_fungal_infected",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_pipe_fungal_infected_0" },
+      { "weight": 1, "sprite": "mon_feral_human_pipe_fungal_infected" },
       { "weight": 1, "sprite": "mon_feral_human_pipe_fungal_infected_1" }
     ],
   "bg": ["shadow_32x32_normal"]
@@ -88,7 +88,7 @@
   {
     "id": "mon_feral_human_crowbar_fungal_infected",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_crowbar_fungal_infected_0" },
+      { "weight": 1, "sprite": "mon_feral_human_crowbar_fungal_infected" },
       { "weight": 1, "sprite": "mon_feral_human_crowbar_fungal_infected_1" }
     ],
   "bg": ["shadow_32x32_normal"]
@@ -96,7 +96,7 @@
   {
     "id": "mon_feral_human_axe_fungal_infected",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_axe_fungal_infected_0" },
+      { "weight": 1, "sprite": "mon_feral_human_axe_fungal_infected" },
       { "weight": 1, "sprite": "mon_feral_human_axe_fungal_infected_1" }
     ],
   "bg": ["shadow_32x32_normal"]
@@ -104,7 +104,7 @@
   {
     "id": "mon_feral_human_axe_fungal_corpse",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_axe_fungal_corpse_0" },
+      { "weight": 1, "sprite": "mon_feral_human_axe_fungal_corpse" },
       { "weight": 1, "sprite": "mon_feral_human_axe_fungal_corpse_1" }
     ],
   "bg": ["shadow_32x32_normal"]
@@ -112,7 +112,7 @@
   {
     "id": "mon_feral_human_pipe_fungal_corpse",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_pipe_fungal_corpse_0" },
+      { "weight": 1, "sprite": "mon_feral_human_pipe_fungal_corpse" },
       { "weight": 1, "sprite": "mon_feral_human_pipe_fungal_corpse_1" }
     ],
   "bg": ["shadow_32x32_normal"]
@@ -120,7 +120,7 @@
   {
     "id": "mon_feral_human_crowbar_fungal_corpse",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_human_crowbar_fungal_corpse_0" },
+      { "weight": 1, "sprite": "mon_feral_human_crowbar_fungal_corpse" },
       { "weight": 1, "sprite": "mon_feral_human_crowbar_fungal_corpse_1" }
     ],
   "bg": ["shadow_32x32_normal"]

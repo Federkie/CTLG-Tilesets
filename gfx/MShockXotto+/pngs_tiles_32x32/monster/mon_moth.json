@@ -1,7 +1,7 @@
 {
   "id": "mon_moth",
   "fg": [
-    { "weight": 1, "sprite": "mon_moth_0" },
+    { "weight": 1, "sprite": "mon_moth" },
     { "weight": 1, "sprite": "mon_moth_1" }
   ],
   "rotates": false,

@@ -1,0 +1,1 @@
+{"id": "t_missile", "fg": ["3122_t_missile"], "bg": ["t_pavement"], "multitile": true, "additional_tiles": [{"id": "corner", "fg": ["3123_t_missile_2"], "bg": ["t_pavement"]}, {"id": "center", "fg": ["3122_t_missile"], "bg": []}, {"id": "t_connection", "fg": ["3127_t_missile_3"], "bg": []}]}

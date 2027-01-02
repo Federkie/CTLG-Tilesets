@@ -2,7 +2,7 @@
   {
     "id": [ "mon_feral_fancy_rapier", "mon_feral_fancy_rapier_fake" ],
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_fancy_rapier_0" },
+      { "weight": 1, "sprite": "mon_feral_fancy_rapier" },
       { "weight": 1, "sprite": "mon_feral_fancy_rapier_1" },
       { "weight": 1, "sprite": "mon_feral_fancy_rapier_2" },
       { "weight": 1, "sprite": "mon_feral_fancy_rapier_3" },
@@ -17,7 +17,7 @@
   {
     "id": "mon_feral_fancy_crossbow",
     "fg": [
-      { "weight": 1, "sprite": "mon_feral_fancy_crossbow_0" },
+      { "weight": 1, "sprite": "mon_feral_fancy_crossbow" },
       { "weight": 1, "sprite": "mon_feral_fancy_crossbow_1" },
       { "weight": 1, "sprite": "mon_feral_fancy_crossbow_2" },
       { "weight": 1, "sprite": "mon_feral_fancy_crossbow_3" },
